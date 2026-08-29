@@ -19,6 +19,7 @@ Finding reliable and affordable student housing is a major pain point for univer
 
 This repository contains the **Frontend application** of the ecosystem.
 
+
 ## 🧠 Engineering Decisions
 
 *   **Decoupled Architecture:** Built as a standalone Next.js client that consumes a separate backend API, allowing for better scalability and separation of concerns.
@@ -42,3 +43,25 @@ Once the backend is running, clone this repository:
 ```bash
 git clone [https://github.com/Saigo0/Campus.git](https://github.com/Saigo0/Campus.git)
 cd Campus
+```
+
+### 3. Install Dependencies
+```bash
+npm install
+```
+
+### 4. Run the Development Server
+```bash
+npm run dev
+```
+The application will be available at: `http://localhost:3000`
+
+---
+
+## 🤝 Team & Contributors
+
+Building this platform was a collaborative effort. 
+
+*   **[José Otávio (Saigo0)](https://github.com/Saigo0)** - Frontend Development & Architecture
+*   **[Ana Clara (claraacv)](https://github.com/claraacv)** - Frontend Development & UI/UX
+*   **[Pedro Wiggers (PedroWiggersDev)](https://github.com/PedroWiggersDev)** - Backend API Architecture
